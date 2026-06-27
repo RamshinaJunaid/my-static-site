@@ -1,0 +1,1 @@
+document.getElementById('time-display').innerText = "Site loaded successfully at: " + new Date().toLocaleTimeString();
